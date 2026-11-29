@@ -325,8 +325,8 @@ tests/file_map.py.
 - 1161 `ns.Provide` called from: XayaUI/DebugRecord.lua, XayaUI_Bonus_StatCalculator/StatCalculator.lua, XayaUI_Bonus_StatCalculator/StatMath.lua, XayaUI_Bonus_StatCalculator/StatModel.lua, XayaUI_Debug/RulesEngine.lua, XayaUI_Debug/RulesPerf.lua, XayaUI_Debug/RulesStatus.lua, XayaUI_Debug/RunLogger.lua, XayaUI_Options/InfoPane.lua, XayaUI_Options/Options.lua, XayaUI_Options/RuleEditor/AuraSources.lua, XayaUI_Rules/Combat/AuraModel.lua, XayaUI_Rules/RuleDefaults.lua
 - 1162 `ns.Service` called from: XayaUI/Core.lua, XayaUI/DebugRecord.lua, XayaUI/RecycleBin.lua, XayaUI/Theme.lua, XayaUI_Bonus/StatCalculatorLoader.lua, XayaUI_Bonus_StatCalculator/StatCalculator.lua, XayaUI_Bonus_StatCalculator/StatModel.lua, XayaUI_Debug/BugReport.lua, XayaUI_Debug/RulesEngine.lua, XayaUI_Debug/RulesPerf.lua, XayaUI_Debug/RulesStatus.lua, XayaUI_Options/Mover.lua, XayaUI_Options/Options.lua, XayaUI_Options/RuleEditor/AuraSources.lua, XayaUI_Options/RuleEditor/AutoPicker.lua, XayaUI_Options/RuleEditor/DisplayTab.lua, XayaUI_Options/RuleEditor/Drafts.lua, XayaUI_Options/RuleEditor/Editor.lua, XayaUI_Options/RuleEditor/OutcomesEditor.lua, XayaUI_Options/RuleEditor/RuleMerge.lua, XayaUI_Options/RuleEditor/RuleSearch.lua, XayaUI_Options/RuleEditor/RuleSettings.lua, XayaUI_Options/RuleEditor/RulesTree.lua, XayaUI_Options/RuleEditor/SaveBar.lua, XayaUI_Options/RuleEditor/ShelvedElements.lua, XayaUI_Options/RuleEditor/Sidebar.lua, XayaUI_Options/RuleEditor/SpellSearch.lua, XayaUI_Options/RuleEditor/TextureList.lua, XayaUI_Options/RuleEditor/TreeHelpers.lua, XayaUI_Options/RuleEditor/TriggersEditor.lua, XayaUI_Options/TalentDump.lua, XayaUI_Rules/Combat/AuraDisplay.lua, XayaUI_Rules/Combat/AuraModel.lua, XayaUI_Rules/RuleDefaults.lua, XayaUI_Rules/RuleShare.lua
 - 1180 `local TipLine`
-- 1191 `ns.Tip.Show` (no caller in other files)
-- 1199 `ns.Tip.Hide` (no caller in other files)
+- 1191 `ns.Tip.Show` called from: XayaUI/MinimapButton.lua, XayaUI_Options/Mover.lua
+- 1199 `ns.Tip.Hide` called from: XayaUI/MinimapButton.lua, XayaUI_Options/Mover.lua
 - 1223 `local StripUnderscore`
 - 1231 `local StripNever`
 - 1242 `local StripDbTable`
@@ -1941,9 +1941,9 @@ tests/file_map.py.
 ### XayaUI_Options/Options.lua (201 functions)
 
 - 20 `local missing`
-- 39 `ns.OptionsApi.DeleteFolderAll` called from: XayaUI_Options/RuleEditor/Sidebar.lua
+- 39 `ns.OptionsApi.DeleteFolderAll` (no caller in other files)
 - 49 `ns.FeatureTreesOpen` (no caller in other files)
-- 64 `ns.OptionsApi.OpenOnSelect` (no caller in other files)
+- 64 `ns.OptionsApi.OpenOnSelect` called from: XayaUI_Options/Skin.lua
 - 76 `ns.SettingsTabOf` (no caller in other files)
 - 93 `ns.OptionsApi.ReskinOverview` (no caller in other files)
 - 97 `page.hidden` (no caller in other files)
@@ -1951,7 +1951,7 @@ tests/file_map.py.
 - 110 `set`
 - 112 `name`
 - 125 `ns.OptionsApi.ReloadPrompt` (no caller in other files)
-- 135 `ns.OptionsApi.PaintTabSwitches` (no caller in other files)
+- 135 `ns.OptionsApi.PaintTabSwitches` called from: XayaUI_Options/TreePaint.lua
 - 136 `local walk`
 - 145 `ns.OptionsApi.PaintTabSwitch` (no caller in other files)
 - 202 `ns.OptionsApi.ModuleTabs` (no caller in other files)
@@ -1961,12 +1961,12 @@ tests/file_map.py.
 - 276 `o.hidden` called from: XayaUI_Options/RuleEditor/Editor.lua, XayaUI_Options/RuleEditor/RuleSearch.lua, XayaUI_Options/RuleEditor/TriggersEditor.lua
 - 295 `ns.OptionsApi.WrapDisabled` (no caller in other files)
 - 299 `o.disabled` called from: XayaUI_Options/RuleEditor/Editor.lua
-- 306 `ns.OptionsApi.FeatureRow` (no caller in other files)
-- 315 `ns.OptionsApi.NestX` (no caller in other files)
-- 322 `ns.OptionsApi.NoteNameL` (no caller in other files)
-- 332 `ns.OptionsApi.Muted` (no caller in other files)
+- 306 `ns.OptionsApi.FeatureRow` called from: XayaUI_Options/TreePaint.lua
+- 315 `ns.OptionsApi.NestX` called from: XayaUI_Options/TreePaint.lua
+- 322 `ns.OptionsApi.NoteNameL` called from: XayaUI_Options/TreePaint.lua
+- 332 `ns.OptionsApi.Muted` called from: XayaUI_Options/TreePaint.lua
 - 336 `ns.OptionsApi.RowOff` (no caller in other files)
-- 355 `ns.OptionsApi.GreyRow` (no caller in other files)
+- 355 `ns.OptionsApi.GreyRow` called from: XayaUI_Options/TreePaint.lua
 - 373 `Tree.Keep` called from: XayaUI_Options/RuleEditor/AutoPicker.lua, XayaUI_Options/RuleEditor/RulesTree.lua, XayaUI_Options/TreePaint.lua
 - 377 `Tree.Get` (no caller in other files)
 - 389 `Tree.AcePending` called from: XayaUI_Options/TreePaint.lua
@@ -2076,7 +2076,7 @@ tests/file_map.py.
 - 892 `ns.UI.Drafts` (no caller in other files)
 - 893 `ns.UI.RecycleBin` (no caller in other files)
 - 899 `ns.OptionsApi.OpenPage` (no caller in other files)
-- 919 `ns.UI.Settings` called from: XayaUI/Modules.lua, XayaUI_Bonus/Calculator.lua, XayaUI_Bonus/ProfilePart.lua, XayaUI_Bonus/StatCalculatorLoader.lua, XayaUI_Bonus_StatCalculator/StatCalculator.lua, XayaUI_Debug/BugReport.lua, XayaUI_Debug/Console.lua, XayaUI_Options/AuraSetup.lua, XayaUI_Options/InfoPane.lua, XayaUI_Options/Mover.lua, XayaUI_Options/RuleEditor/AuraSources.lua, XayaUI_Options/RuleEditor/Drafts.lua, XayaUI_Options/RuleEditor/RuleSettings.lua, XayaUI_Options/Skin.lua, XayaUI_Options/ThemeEditor.lua, XayaUI_Rules/AuraAlias.lua, XayaUI_Rules/ClassLearn.lua, XayaUI_Rules/Combat/AuraDisplay.lua, XayaUI_Rules/Combat/AuraModel.lua, XayaUI_Rules/Combat/AuraTracker.lua, XayaUI_Rules/Conditions.lua, XayaUI_Rules/Cues.lua, XayaUI_Rules/Engine.lua, XayaUI_Rules/RuleDefaults.lua, XayaUI_Rules/RuleShare.lua, XayaUI_Rules/Timing.lua, XayaUI_Rules/Visual.lua
+- 919 `ns.UI.Settings` (no caller in other files)
 - 924 `ns.InfoPass` called from: XayaUI_Options/RuleEditor/RulesTree.lua
 - 926 `local ord`
 - 927 `local walk`
@@ -2094,12 +2094,12 @@ tests/file_map.py.
 - 1021 `func`
 - 1037 `local SettingsOn`
 - 1056 `settings.hidden` (no caller in other files)
-- 1079 `ns.OptionsApi.WithCueMemo` (no caller in other files)
+- 1079 `ns.OptionsApi.WithCueMemo` called from: XayaUI_Options/RuleEditor/RulesTree.lua, XayaUI_Options/TreePaint.lua
 - 1083 `local memo`
 - 1103 `local memoP`
 - 1127 `ns.BuildOptionsTable` called from: XayaUI_Options/Skin.lua
-- 1133 `ns.OptionsApi.HalfInputs` (no caller in other files)
-- 1163 `ns.OptionsApi.Toggle` (no caller in other files)
+- 1133 `ns.OptionsApi.HalfInputs` called from: XayaUI_Options/RuleEditor/RulesTree.lua
+- 1163 `ns.OptionsApi.Toggle` called from: XayaUI_Options/Mover.lua
 - 1199 `local LowerWindow`
 - 1251 `local TrayOpen`
 - 1255 `local ApplyTrayState`
@@ -2128,8 +2128,8 @@ tests/file_map.py.
 - 1807 `Tree.WatchPicker` (no caller in other files)
 - 1830 `Tree.ClosePicker` (no caller in other files)
 - 1835 `Tree.CombatStart` called from: XayaUI_Options/AuraSetup.lua, XayaUI_Options/Mover.lua
-- 1869 `ns.OptionsApi.IsOpen` (no caller in other files)
-- 1871 `ns.OptionsApi.LastTree` (no caller in other files)
+- 1869 `ns.OptionsApi.IsOpen` called from: XayaUI_Options/Mover.lua
+- 1871 `ns.OptionsApi.LastTree` called from: XayaUI_Options/Skin.lua
 - 1872 `ns.OptionsApi.SkinOn` (no caller in other files)
 - 1878 `local FindKey`
 - 1884 `RuleNode`
@@ -2581,9 +2581,9 @@ tests/file_map.py.
 - 811 `xuiCollapsed`
 - 812 `xuiToggle`
 - 820 `o.hidden` called from: XayaUI_Options/Options.lua, XayaUI_Options/RuleEditor/RuleSearch.lua, XayaUI_Options/RuleEditor/TriggersEditor.lua
-- 831 `ns.OptionsApi.RuleRowHidden` (no caller in other files)
-- 834 `ns.OptionsApi.RuleRowName` (no caller in other files)
-- 844 `ns.OptionsApi.RuleDataFixes` (no caller in other files)
+- 831 `ns.OptionsApi.RuleRowHidden` called from: XayaUI_Options/RuleEditor/RulesTree.lua
+- 834 `ns.OptionsApi.RuleRowName` called from: XayaUI_Options/RuleEditor/RulesTree.lua
+- 844 `ns.OptionsApi.RuleDataFixes` called from: XayaUI_Options/RuleEditor/RulesTree.lua
 - 856 `local BuildRule`
 - 858 `local on`
 - 862 `local ProgLocked`
@@ -3047,7 +3047,7 @@ tests/file_map.py.
 
 ### XayaUI_Options/RuleEditor/RuleSettings.lua (26 functions)
 
-- 22 `ns.OptionsApi.RuleEditor.SettingsRows` (no caller in other files)
+- 22 `ns.OptionsApi.RuleEditor.SettingsRows` called from: XayaUI_Options/Options.lua
 - 29 `get`
 - 30 `set`
 - 33 `get`
@@ -3112,7 +3112,7 @@ tests/file_map.py.
 - 383 `ns.AutoHave` (no caller in other files)
 - 390 `local AutoPopulate`
 - 431 `local AutoPreview`
-- 453 `ns.UI.NewRule` called from: XayaUI_Options/RuleEditor/AutoPicker.lua, XayaUI_Options/RuleEditor/OutcomesEditor.lua, XayaUI_Options/RuleEditor/Sidebar.lua, XayaUI_Rules/Cues.lua, XayaUI_Rules/RuleDefaults.lua
+- 453 `ns.UI.NewRule` called from: XayaUI_Options/RuleEditor/RuleSettings.lua, XayaUI_Options/Skin.lua
 - 454 `local PickType`
 - 475 `ns.UI.Import` (no caller in other files)
 - 478 `ns.UI.Export` (no caller in other files)
@@ -3256,7 +3256,7 @@ tests/file_map.py.
 - 1019 `local walk`
 - 1035 `v.hidden` called from: XayaUI_Bonus_StatCalculator/StatModel.lua, XayaUI_Options/Options.lua
 - 1040 `v.name` called from: XayaUI/Sound.lua, XayaUI_Options/Options.lua
-- 1071 `ns.OptionsApi.RuleEditor.BuildRulesTab` (no caller in other files)
+- 1071 `ns.OptionsApi.RuleEditor.BuildRulesTab` called from: XayaUI_Options/Options.lua
 - 1075 `local SetupButton`
 - 1078 `func`
 - 1087 `func`
@@ -3297,12 +3297,12 @@ tests/file_map.py.
 - 1453 `name`
 - 1475 `func`
 - 1487 `v.hidden` called from: XayaUI_Bonus_StatCalculator/StatModel.lua, XayaUI_Options/Options.lua
-- 1500 `ns.OptionsApi.RuleStub` (no caller in other files)
-- 1506 `ns.OptionsApi.FillRule` (no caller in other files)
+- 1500 `ns.OptionsApi.RuleStub` called from: XayaUI_Options/RuleEditor/Editor.lua
+- 1506 `ns.OptionsApi.FillRule` called from: XayaUI_Options/Options.lua
 - 1534 `AceConfigDialog.FeedGroup` called from: XayaUI_Options/RuleEditor/Drafts.lua
 - 1549 `AceConfigDialog.SelectGroup` called from: XayaUI_Options/Options.lua, XayaUI_Options/RuleEditor/ShelvedElements.lua, XayaUI_Options/RuleEditor/Sidebar.lua, XayaUI_Options/RuleEditor/TreeHelpers.lua
-- 1566 `ns.OptionsApi.EditRule` called from: XayaUI/Modules.lua, XayaUI_Options/Mover.lua, XayaUI_Rules/Visual.lua
-- 1592 `ns.OptionsApi.EditFolder` called from: XayaUI/Modules.lua, XayaUI_Options/Mover.lua
+- 1566 `ns.OptionsApi.EditRule` (no caller in other files)
+- 1592 `ns.OptionsApi.EditFolder` (no caller in other files)
 
 ### XayaUI_Options/RuleEditor/SaveBar.lua (6 functions)
 
@@ -3549,7 +3549,7 @@ tests/file_map.py.
 - 588 `local SpellIconLeave`
 - 589 `local SpellIconEnter`
 - 602 `local AttachSpellTip`
-- 613 `ns.OptionsApi.TreePaint.rules.Widget` (no caller in other files)
+- 613 `ns.OptionsApi.TreePaint.rules.Widget` called from: XayaUI_Options/TreePaint.lua
 
 ### XayaUI_Options/RuleEditor/TextureList.lua (0 functions)
 
@@ -3607,7 +3607,7 @@ tests/file_map.py.
 - 66 `ns.DecorateBuiltinTriggers` called from: XayaUI_Options/RuleEditor/Editor.lua
 - 68 `local changed`
 - 69 `local setup`
-- 95 `pane.args.hdr.arg.xuiActions` (no caller in other files)
+- 95 `pane.args.hdr.arg.xuiActions` called from: XayaUI_Options/RuleEditor/Editor.lua, XayaUI_Options/Skin.lua
 - 125 `local CombatLine`
 - 127 `hidden`
 - 128 `name`

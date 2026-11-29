@@ -125,16 +125,26 @@ def build():
     addon_lua = sorted(p for p in tracked if p.endswith(".lua") and not is_lib(p) and p.split("/")[0] in FOLDERS)
     texts = {p: read(p) for p in addon_lua}
     defs = {p: functions(texts[p]) for p in addon_lua}
+    # One pass per file: every "Tbl.Name" / "Tbl:Name" it mentions (XayaUI_NS counts as ns). Lookups are then set membership,
+    # instead of one regex search per function per file.
+    ref_re = re.compile(r"(?=\b([A-Za-z_][A-Za-z0-9_]*)[.:]([A-Za-z_][A-Za-z0-9_]*)\b)")   # lookahead: "ns.Compat.Send" gives both pairs
+    mentions = {}
+    for p in addon_lua:
+        refs = set()
+        for tbl, fn in ref_re.findall(texts[p]):
+            refs.add(("ns" if tbl == "XayaUI_NS" else tbl, fn))
+        mentions[p] = refs
+    users = defaultdict(set)
+    for p, refs in mentions.items():
+        for r in refs:
+            users[r].add(p)
 
     def callers(path, name, is_local):
         if is_local or ":" in name or "." not in name:
             return None
-        tbl, fn = name.split(".")[0], name.split(".")[-1]
-        if tbl == "ns":
-            pats = [re.compile(r"\b(?:ns|XayaUI_NS)\.%s\b" % re.escape(fn))]
-        else:
-            pats = [re.compile(r"\b%s[.:]%s\b" % (re.escape(tbl), re.escape(fn)))]
-        return sorted(q for q in addon_lua if q != path and any(p.search(texts[q]) for p in pats))
+        parts = name.split(".")
+        key = (parts[0], parts[1]) if len(parts) == 2 else (parts[-2], parts[-1])
+        return sorted(q for q in users.get(key, ()) if q != path)
 
     # FILE-MAP.md
     m = ["# XayaUI file map", "",
